@@ -77,6 +77,9 @@ jobs:
 
       - name: Export Release AAB (Google Play)
         run: |
+          mkdir -p android/build
+          unzip -q -o "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable/android_source.zip" -d android/build
+          echo "${GODOT_VERSION}.stable" > android/.build_version
           cp export_presets.cfg export_presets_aab.bak
           sed -i 's|gradle_build/use_gradle_build=false|gradle_build/use_gradle_build=true|' export_presets.cfg
           sed -i 's|gradle_build/export_format=0|gradle_build/export_format=1|' export_presets.cfg
