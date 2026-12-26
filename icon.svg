@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="squircle">
+      <rect x="20" y="20" width="472" height="472" rx="112" ry="112"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051321"/>
+      <stop offset="48%" stop-color="#0b1824"/>
+      <stop offset="52%" stop-color="#1b0b08"/>
+      <stop offset="100%" stop-color="#2a0a04"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#074b68"/>
+      <stop offset="45%" stop-color="#26d4ff"/>
+      <stop offset="100%" stop-color="#e8fbff"/>
+    </linearGradient>
+    <linearGradient id="emberGlow" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7a1b04"/>
+      <stop offset="45%" stop-color="#ff5e18"/>
+      <stop offset="100%" stop-color="#fff0c4"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38d8ff"/>
+      <stop offset="50%" stop-color="#8b9db0"/>
+      <stop offset="100%" stop-color="#ff621a"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <rect x="20" y="20" width="472" height="472" fill="url(#bgGrad)"/>
+
+    <!-- Subtle radial energy blooms -->
+    <circle cx="150" cy="256" r="190" fill="#1ac8ff" fill-opacity="0.12"/>
+    <circle cx="362" cy="256" r="190" fill="#ff5514" fill-opacity="0.14"/>
+
+    <!-- Yin-Yang duality ring -->
+    <circle cx="256" cy="256" r="154" fill="#070c12" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.14" stroke-width="3"/>
+    <path d="M 256 102 A 154 154 0 0 0 256 410 A 77 77 0 0 0 256 256 A 77 77 0 0 1 256 102 Z" fill="url(#cyanGlow)" fill-opacity="0.88"/>
+    <path d="M 256 102 A 154 154 0 0 1 256 410 A 77 77 0 0 1 256 256 A 77 77 0 0 0 256 102 Z" fill="url(#emberGlow)" fill-opacity="0.88"/>
+    <circle cx="256" cy="179" r="24" fill="#1a0905"/>
+    <circle cx="256" cy="179" r="13" fill="#ff7024"/>
+    <circle cx="256" cy="333" r="24" fill="#041524"/>
+    <circle cx="256" cy="333" r="13" fill="#46e0ff"/>
+
+    <!-- Crossed katana & twin blade silhouettes -->
+    <g transform="translate(256 256)">
+      <!-- Cyan Kinetic Katana -->
+      <g transform="rotate(-40)">
+        <rect x="-8" y="-215" width="16" height="310" rx="4" fill="#ffffff"/>
+        <rect x="-12" y="-215" width="24" height="310" rx="6" fill="url(#cyanGlow)" fill-opacity="0.55"/>
+        <rect x="-26" y="88" width="52" height="10" rx="3" fill="#9cecff"/>
+        <rect x="-9" y="98" width="18" height="72" rx="4" fill="#0c131c"/>
+      </g>
+      <!-- Ember Gravity Blade -->
+      <g transform="rotate(40)">
+        <rect x="-8" y="-215" width="16" height="310" rx="4" fill="#fff7e2"/>
+        <rect x="-12" y="-215" width="24" height="310" rx="6" fill="url(#emberGlow)" fill-opacity="0.55"/>
+        <rect x="-26" y="88" width="52" height="10" rx="3" fill="#ffb067"/>
+        <rect x="-9" y="98" width="18" height="72" rx="4" fill="#180a08"/>
+      </g>
+    </g>
+
+    <!-- Center clash spark -->
+    <path d="M 256 196 L 266 246 L 316 256 L 266 266 L 256 316 L 246 266 L 196 256 L 246 246 Z" fill="#ffffff"/>
+    <circle cx="256" cy="256" r="14" fill="#fffdf5"/>
+  </g>
+
+  <rect x="20" y="20" width="472" height="472" rx="112" ry="112" fill="none" stroke="url(#rimGrad)" stroke-width="14"/>
+</svg>
